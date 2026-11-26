@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'IBM Plex Sans Arabic', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Ensure numeric columns align cleanly in tables and financial breakdowns */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
